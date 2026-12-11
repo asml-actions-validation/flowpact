@@ -3565,8 +3565,8 @@ packages:
     resolution: {integrity: sha512-VP79XUPxV2CigYP3jWwAUFSku2aKqBH7uTAapFWCBqutsbmDo96KY5o8uh6U+/YSIn5OxJnXp73beVkpqMIGhA==}
     engines: {node: '>=18'}
 
-  minimatch@11.0.9:
-    resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
+  minimatch@11.0.12:
+    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -5835,7 +5835,7 @@ snapshots:
       jsonc-parser: 3.3.1
       marked: 18.1.0
       mime: 1.6.0
-      minimatch: 11.0.9
+      minimatch: 11.0.12
       parse5: 8.0.1
       proper-lockfile: 4.1.2
       read: 1.0.7
@@ -7380,7 +7380,7 @@ snapshots:
 
   mimic-function@5.0.1: {}
 
-  minimatch@11.0.9:
+  minimatch@11.0.12:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.12
@@ -8310,7 +8310,7 @@ snapshots:
 
   vscode-languageclient@10.1.2(patch_hash=a0060cdc18a3e2f4605940791f9f0a7ddfce80f5bf21608f90d6b393306038db):
     dependencies:
-      minimatch: 11.0.9
+      minimatch: 11.0.12
       semver: 7.8.5
       vscode-languageserver-protocol: 3.18.4
       vscode-languageserver-textdocument: 1.0.15
